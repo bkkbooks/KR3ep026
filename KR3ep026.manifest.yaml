@@ -1,0 +1,49 @@
+canonical_identifier: bkk:krp/KR3ep026/v1
+canonical_location: https://kanripo.org/bkk/KR3ep026/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 張畹香醫案
+  identifiers:
+    krp: KR3ep026
+  tags:
+    kr-categories: KR3ep
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ep026.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR3ep026_001.yaml, hash: 'sha256:c3b9af217ec5e1aa6b8aed593934edd288220558daa3c451cb15cb2427696ac2'}
+  - {seq: 3, filename: KR3ep026_003.yaml, hash: 'sha256:11a57df91e03cde1ae9e1d2b5b405779b6d182b79b065e9631b3be028c05345a'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3ep026_001.markers.yaml, hash: 'sha256:c38be233fb4c891b2b33ccb44d222cb5e72250f98b55ef2337951f8c3842d10f'}
+  - {seq: 3, role: markers, filename: assets/KR3ep026_003.markers.yaml, hash: 'sha256:6a4152c63488eab02b7b854dbec89ac47a5f9d524f3cd80586b3b4a044098edc'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3ep026_jc_001-d2.h1s1
+    span:
+    - body
+    - 0
+    - 8754
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ep026_jc_003-d3.h1s1
+    span:
+    - body
+    - 0
+    - 10863
+  label: 卷下
+  type: section
+  level: 1
+hash: sha256:39b3194c836da258690a9d54abcdc93f3e17d1424cad45cc13c70c0e48162189
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
