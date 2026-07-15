@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ep026/v1
 canonical_location: https://kanripo.org/bkk/KR3ep026/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 張畹香醫案
   identifiers:
@@ -17,11 +17,11 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3ep026_001.yaml, hash: 'sha256:a5a9ffc3278f2cb5dac9d1ab1731c7b70bc608bf6d3c8af1aca15ba2af43de37'}
-  - {seq: 3, filename: KR3ep026_003.yaml, hash: 'sha256:37d1519017d832419e29e16d5fab5125d2260f6be014ad25038d5ea9f2383292'}
+  - {seq: 1, filename: KR3ep026_001.yaml, hash: 'sha256:532283db5b9c05e45b04a22911a68f508243e4a1f5636c049cd82659150fa722'}
+  - {seq: 3, filename: KR3ep026_003.yaml, hash: 'sha256:62a33e4f1ac31ebe3b261374d29fe6aade7cec17cea62a4cf605a2af3b8c46f4'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3ep026_001.markers.yaml, hash: 'sha256:c5aae639dbe9f085bd3205f95dbfc89330d25cd1baa61b96d55f478b9b296ee0'}
-  - {seq: 3, role: markers, filename: assets/KR3ep026_003.markers.yaml, hash: 'sha256:0446995dca2f1bbcf72bcd51592f9f48f3dd66441b7ddeaa1eec42e9ff83a40a'}
+  - {seq: 1, role: markers, filename: assets/KR3ep026_001.markers.yaml, hash: 'sha256:eb770e421b4c4d50711dbacf4ae83ce636a14a569e37bfb36b1b8506f7a6d0cc'}
+  - {seq: 3, role: markers, filename: assets/KR3ep026_003.markers.yaml, hash: 'sha256:85ce5d8acc9526cc5a9cc51c1a8b13ecfd1ca4ce5b67d8f534cc1af55bf82024'}
 table_of_contents:
 - ref:
     seq: 1
@@ -43,4 +43,7 @@ table_of_contents:
   label: 卷下
   type: section
   level: 1
-hash: sha256:292acaf9dd7dd209dafb553b7958a1d00e35428570be8734ab5d3dd6085b836d
+hash: sha256:aa9398b309b3dc4d0dc683f704d41e2bbb7a8296c87f24f40af0b58a2cb2879a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
